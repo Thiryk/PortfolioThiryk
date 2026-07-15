@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<!-- Desenvolvido por ThirykDEV • 2026 -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thiago | Desenvolvimento Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="grid-bg"></div>
+
+  <header>
+    <nav>
+      <h2>Thiago<span class="dot">.</span></h2>
+      <div>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="eyebrow"><span class="cursor"></span>DESENVOLVIMENTO WEB</div>
+      <h1>Sites que resolvem <span class="hl">problema de verdade.</span></h1>
+      <p>Sites rápidos e responsivos para negócios locais, profissionais da beleza e marcas pessoais — com agendamento direto pelo WhatsApp.</p>
+      <a class="btn" href="#contato">Fale comigo</a>
+
+      <div class="stampblock">
+        <div><span>DESENVOLVEDOR</span>Thiago</div>
+        <div><span>FOCO</span>Web p/ negócio local</div>
+        <div><span>STATUS</span>Disponível pra projetos</div>
+        <div><span>BASE</span>RS, Brasil</div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="sobre" class="card reveal">
+      <div class="folha"><span class="num">01</span>SOBRE<div class="rule"></div></div>
+      <p>Me chamo Thiago e trabalho com criação de sites e landing pages. Meu foco é ajudar pequenos negócios a terem mais presença online, credibilidade e facilidade no atendimento.</p>
+    </section>
+
+    <section id="servicos" class="reveal">
+      <div class="folha"><span class="num">02</span>SERVIÇOS<div class="rule"></div></div>
+      <div class="grid">
+        <div class="box">
+          <div class="idx">/ 01</div>
+          <h3>Landing Pages</h3>
+          <p>Páginas diretas para divulgar serviços e converter visitantes em clientes.</p>
+        </div>
+        <div class="box">
+          <div class="idx">/ 02</div>
+          <h3>Sites Profissionais</h3>
+          <p>Sites completos com informações, galeria e serviços de acordo com as necessidades do cliente.</p>
+        </div>
+        <div class="box">
+          <div class="idx">/ 03</div>
+          <h3>Design Responsivo</h3>
+          <p>Layout adaptado para celular, tablet e computador.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="reveal">
+      <div class="folha"><span class="num">03</span>PROJETOS<div class="rule"></div></div>
+      <div class="project">
+        <div class="project-head">
+          <h3>Site para Nail Designer</h3>
+          <span class="status">NO AR</span>
+        </div>
+        <p>Projeto com galeria de trabalhos, lista de serviços e contato direto pelo WhatsApp. Deploy leve via Cloudflare Workers.</p>
+        <div class="stack-tags">
+          <span class="tag">HTML/CSS/JS</span>
+          <span class="tag">Cloudflare Workers</span>
+          <span class="tag">WhatsApp</span>
+        </div>
+        <a href="https://verinails.thiryk-dev.workers.dev/" target="_blank">Ver projeto →</a>
+      </div>
+    </section>
+
+    <section id="contato" class="card reveal">
+      <div class="folha"><span class="num">04</span>CONTATO<div class="rule"></div></div>
+      <p>Quer um site para o seu negócio?</p>
+      <a class="btn" href="https://wa.me/5551997583828" target="_blank">Chamar no WhatsApp</a>
+    </section>
+  </main>
+
+  <footer>
+    <span>THIAGO © 2026</span>
+    <span>DESENVOLVIDO POR THIRYKDEV</span>
+  </footer>
+
+  <script>
+    const els = document.querySelectorAll('.reveal');
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    },{threshold:0.12});
+    els.forEach(el=>io.observe(el));
+  </script>
+
+</body>
+</html>
